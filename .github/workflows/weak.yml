@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 SixStar Lab
+# Expected result: red. 2LW6 is the council multisig used in the Drift takeover of 2026-04-01: 2 of 5 keys, no time lock.
+# The check flags it weak and fails the job, which is what a team would want on its own multisig.
+name: control-check-weak
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sixstarlab/solana-fundflow-watch@v0.1.0
+        with:
+          rpc-url: https://api.mainnet-beta.solana.com
+          multisigs: 2LW6PSEjp81xSEttWwXDB6Etb1eKdhYPbFEojYbyhx88

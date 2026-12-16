@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 SixStar Lab
+# Expected result: green. The Squads v4 program has no upgrade authority, so nobody can change it.
+name: control-check-healthy
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sixstarlab/solana-fundflow-watch@v0.1.0
+        with:
+          rpc-url: https://api.mainnet-beta.solana.com
+          programs: SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf
