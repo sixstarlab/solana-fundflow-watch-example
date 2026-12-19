@@ -1,6 +1,6 @@
 # solana-fundflow-watch example
 
-This repository runs the [solana-fundflow-watch](https://github.com/sixstarlab/solana-fundflow-watch) GitHub Action, pinned to `v0.1.6`, on two public Solana addresses. It shows what a passing check and a failing check look like.
+This repository runs the [solana-fundflow-watch](https://github.com/sixstarlab/solana-fundflow-watch) GitHub Action, pinned to `v0.1.7`, on two public Solana addresses. It shows what a passing check and a failing check look like.
 
 | Workflow | Checks | Expected |
 |---|---|---|
